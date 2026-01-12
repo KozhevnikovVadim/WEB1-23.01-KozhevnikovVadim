@@ -9,3 +9,60 @@
 .test {
     color: red !important;
 }
+.paragraph {
+    font-size: 16px;
+    line-height: 26px;
+    color: #1F3F68;
+    font-family: "Inter", sans-serif;
+}
+.h1-title {
+    font-size: 64px;
+    color: #1F3F68;
+}
+.contacts-h2 {
+    font-weight: 500;
+    font-size: 44px;
+    text-align: center;
+}
+.h3-title {
+    font-size: 36px;
+    text-align: center;
+}
+.h4-title {
+    font-size: 20px;
+    line-height: 30px;
+    color: #1F3F68;
+}
+.form-input {
+    border: 1px solid #356EAD;
+    box-sizing: border-box;
+    border-radius: 10px;
+    opacity: 0.4;
+}
+.submit-button {
+    background: linear-gradient(to bottom, #5A98D0, #d2421a);
+    box-shadow: 5px 20px 50px rgba(16, 112, 177, 0.2);
+    border-radius: 10px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 26px;
+    text-align: center;
+    color: #FFFFFF;
+    text-transform: uppercase;
+}
+.form-with-bg {
+    background-image: url('../img/bg.jpg');
+    padding: 20px;
+}
+.breadcrumbs {
+    margin: 15px 20px;
+    font-size: 16px;
+}
+
+.breadcrumbs a {
+    color: #5A98D0;
+}
+
+.breadcrumbs span {
+    color: #1F3F68;
+}
