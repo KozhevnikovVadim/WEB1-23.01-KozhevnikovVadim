@@ -3,58 +3,265 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Велосипеды - Главная</title>
-    <link rel="stylesheet" href="assets/styles/style.css">
+    <title>IT WEBSITE - Блоки по макету</title>
 </head>
 <body>
-    <header>
-        <img src="assets/img/logo.png" alt="Логотип магазина велосипедов" width="100">
-        
-        <nav>
+
+    <!-- 1. Зеленый блок (Шапка) -->
+    <header class="main-header">
+        <div class="site-name">IT WEBSITE</div>
+        <nav class="main-menu">
             <ul>
-                <li><a href="index.html">Главная</a></li>
-                <li><a href="contacts.html">Контакты</a></li>
+                <li><a href="#">Cases</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Contacts</a></li>
             </ul>
         </nav>
+        <div class="header-contacts">
+            <p>+7 (111) 111-11-11</p>
+            <p>mail@example.com</p>
+        </div>
     </header>
+    <hr>
 
-    <div class="breadcrumbs">
-        <a href="index.html">Главная</a> / 
-        <span>Текущая страница</span>
-    </div>
+    <!-- 2. Зеленый блок (Главное) -->
+    <section class="hero-banner">
+        
+        <!-- Первый красный блок -->
+        <div class="hero-content">
+            <h1>Development of mobile applications and web services of any complexity</h1>
+            <p>We create mobile applications for iOS, Android that transfer your business to mobile applications of your customers’ devices</p>
+        </div>
+        
+        <!-- Второй красный блок -->
+        <div class="callback-form">
+            <h2>Leave your contacts and we will call you back within 30 minutes</h2>
+            
+            <!-- Желтый блок -->
+            <div class="form-inputs">
+                <input type="tel" placeholder="Phone number">
+                <input type="text" placeholder="Full name">
+                <button>Get consultation</button>
+            </div>
+        </div>
+        
+    </section>
+    <hr>
 
-    <main>
-        <h1 class="h1-title">Магазин велосипедов</h1>
+    <!-- 3. Зеленый блок (Технологии) -->
+    <section class="technologies-block">
         
-        <p class="paragraph">Мы продаем лучшие велосипеды в городе</p>
+        <!-- Первый красный блок (слева) -->
+        <div class="tech-list">
+            <h2>Full development cycle</h2>
+            <p>We use proven technologies</p>
+            <h3>Web</h3>
+            <h3>Mobile</h3>
+        </div>
         
-        <h3 class="h3-title">Наши преимущества</h3>
+        <!-- Второй красный блок (справа) -->
+        <div class="development-services">
+            <h3>iOS development</h3>
+            <h3>Android development</h3>
+            <h3>Web development</h3>
+            <h3>UI/UX design</h3>
+            <h3>Testing</h3>
+            <h3>IT consulting</h3>
+        </div>
         
-        <h4 class="h4-title">Качество и гарантия</h4>
-        
-        <p class="paragraph">Все велосипеды проходят проверку перед продажей</p>
-        
-        <h3 class="h3-title">Почему мы?</h3>
-        
-        <p class="paragraph">У нас большой выбор и хорошие цены</p>
-        
-        <hr>
-    </main>
+    </section>
+    <hr>
 
-    <footer>
-        <h3 class="h3-title">Наши контакты</h3>
+    <!-- 4. Зеленый блок (Индустрии) -->
+    <section class="industries-block">
+        <h2>Developed more than 100 projects in 15 industries</h2>
         
-        <p class="paragraph">Свяжитесь с нами любым удобным способом</p>
+        <!-- Красный блок -->
+        <div class="industries-list">
+            
+            <!-- Синие блоки (категории) -->
+            <div class="industry-category">
+                <h4>Education</h4>
+            </div>
+            
+            <div class="industry-category">
+                <h4>Fitness and sport</h4>
+            </div>
+            
+            <div class="industry-category">
+                <h4>Auto, transport</h4>
+            </div>
+            
+            <div class="industry-category">
+                <h4>Bank</h4>
+            </div>
+            
+            <div class="industry-category">
+                <h4>Medicine, health</h4>
+            </div>
+            
+            <div class="industry-category">
+                <h4>Construction</h4>
+            </div>
+            
+            <div class="industry-category">
+                <h4>Game projects</h4>
+            </div>
+            
+            <div class="industry-category">
+                <h4>Marketplaces</h4>
+            </div>
+            
+        </div>
+    </section>
+    <hr>
+
+        <!-- 5. Зеленый блок (Проекты) -->
+    <section class="projects-block">
+        <h2>Projects we are proud of</h2>
         
-        <hr>
+        <!-- Первый красный блок (проекты) -->
+        <div class="project-logos">
+            
+            <!-- Синий блок внутри красного -->
+            <div class="featured-project">
+                <h3>I-teka</h3>
+            </div>
+        </div>
         
-        <ul>
-            <li>Магазин велосипедов</li>
-            <li>Телефон: +7 999 9999999</li>
-            <li>Email: info@shop.ru</li>
-        </ul>
+        <!-- Второй красный блок (детали проекта) -->
+        <div class="project-details">
+            <h3>I-teka</h3>
+            <p>The application is designed to search for drugs by availability in pharmacies in cities. During quarantine, the application helped many people, which gives more value.</p>
+            <p>Business analysis / iOS / Android / QA / UI/UX Design</p>
+            <p>Kazakhstan / Medicine</p>
+            
+            <div class="project-stats">
+                <p>400% User Growth</p>
+                <p>+200 000 Active Users</p>
+            </div>
+            
+            <div class="app-buttons">
+                <button>App Store</button>
+                <button>Google Play</button>
+            </div>
+        </div>        
+    </section>
+    <hr>
+
+        <!-- 6. Зеленый блок (Обсуждение проекта) -->
+    <section class="project-discussion-block">
+        <h2>Let's discuss Your project</h2>
         
-        <p class="paragraph">Все права защищены</p>
+        <!-- Два красных блока рядом -->
+        <div class="discussion-container">
+            
+            <!-- Левый красный блок -->
+            <div class="discussion-text">
+                <h3>Let's figure out how to create an effective application, its cost and terms of its development</h3>
+            </div>
+            
+            <!-- Правый красный блок -->
+            <div class="discussion-form">
+                <input type="tel" placeholder="Phone number">
+                <input type="text" placeholder="Full name">
+                <button>Discuss the project</button>
+            </div>
+            
+        </div>
+    </section>
+    <hr>
+        <!-- 7. Зеленый блок (Этапы разработки) -->
+    <section class="stages-title-block">
+        <h2>Application Development Stages</h2>
+        
+        <!-- Синий блок -->
+        <div class="stage-example">
+            <h3>Analysis</h3>
+            <p>We write technical specifications for development, taking into account the business processes and technologies of the customer and the needs of users.</p>
+        </div>
+    </section>
+    <hr>
+
+        <!-- 8. Зеленый блок (О команде) -->
+    <section class="team-block">
+        <h2>Our team</h2>
+        
+        <!-- Красный блок с информацией о команде -->
+        <div class="team-info">
+            <p>All the necessary specialists - from a designer to a tester - are on our staff. We hire the best specialists in the market. It's expensive but worth it.</p>
+            <div class="team-stats">
+                <p>28 projects</p>
+                <p>+100 in IT sphere</p>
+                <p>7 years</p>
+            </div>
+            <img src="team-photo.jpg" alt="Our team" width="400">
+        </div>
+    </section>
+    <hr>
+
+        <!-- 9. Зеленый блок (Книга) -->
+    <section class="ebook-block">
+        <h2>Get the book for free by leaving your contacts</h2>
+        
+        <!-- Один красный блок -->
+        <div class="ebook-form-section">
+            <form>
+                <input type="tel" placeholder="Phone number">
+                <input type="text" placeholder="Your full name">
+                <input type="email" placeholder="email">
+                <button>Send</button>
+            </form>
+        </div>
+    </section>
+    <hr>
+
+        <!-- 10. Зеленый блок (FAQ) -->
+    <section class="faq-block">
+        
+        <!-- Красный блок -->
+        <div class="faq-main-container">
+            
+            <!-- Синий блок внутри -->
+            <div class="faq-items-wrapper">
+                <div class="faq-question">
+                    <h3>How long will development take?</h3>
+                    <p>Development terms directly depend on the requirements for the mobile application...</p>
+                </div>
+                
+                <div class="faq-question">
+                    <h3>What is the cost of a mobile application?</h3>
+                    <p>Average development time from start to finished application...</p>
+                </div>
+                
+                <div class="faq-question">
+                    <h3>Do you provide a guarantee for the mobile application?</h3>
+                    <p>Yes, we provide a guarantee for the mobile application.</p>
+                </div>
+                
+                <div class="faq-question">
+                    <h3>I will not tell my idea, do you guarantee confidentiality?</h3>
+                    <p>Yes, we guarantee complete confidentiality.</p>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+    <hr>
+
+        <!-- 11. Зеленый блок (Футер) -->
+    <footer class="site-footer">
+        <h2>IT WEBSITE</h2>
+        
+        <!-- Красный блок -->
+        <div class="footer-content">
+            
+            <!-- Синий блок внутри красного -->
+            <div class="contact-numbers">
+                <p>+7 (778) 395 90 26</p>
+            </div>
+        </div>
     </footer>
+    <hr>
 </body>
 </html>
